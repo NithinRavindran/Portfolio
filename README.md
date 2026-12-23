@@ -353,3 +353,13 @@ I’m interested in **Product Owner, Product Analyst and Associate Product Manag
 ---
 
 <sub>Portfolio note: This page summarises professional domain experience and selected portfolio work. The Corporate Travel Platform link is a portfolio repository; other domain descriptions summarise experience and do not imply that employer-owned systems or confidential source code are public. Metrics are reported project-level outcomes and should be explained in their original context.</sub>
+
+
+## Recruiter resources
+
+- **[Live portfolio website](https://nithinravindran.github.io/Portfolio/)** — professional overview and selected case studies.
+- **[View / download resume](Nithin_Ravindran_Resume.md)** — ATS-focused resume in Markdown; use the browser's print function to save a PDF copy.
+- **[Recommendations and social proof](RECOMMENDATIONS.md)** — genuine endorsement collection policy and request template. No testimonials are published without written approval.
+- **[Metric evidence guide](PORTFOLIO-METRIC-EVIDENCE.md)** — definitions and context for project/team-level figures.
+
+GitHub Pages deployment is configured in `.github/workflows/pages.yml`. If Pages is not already enabled, set **Settings → Pages → Build and deployment → Source: GitHub Actions** once.
