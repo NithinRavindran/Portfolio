@@ -32,7 +32,6 @@
 | Start here | Evidence to review |
 |---|---|
 | [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) | Product requirements, lifecycle decisions, policy workflows and supplier integration scenarios |
-| [Technical Product Management Lab](https://github.com/NithinRavindran/Technical-Product-Management-Lab) | OpenAPI contract, Postman examples, test strategy and integration reliability |
 | [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Product discovery, prioritisation, delivery practices and cross-domain case studies |
 
 **Resume:** A downloadable resume link will be added after the final resume is selected. No placeholder download is provided.
@@ -303,7 +302,6 @@ I use technical understanding to clarify requirements, assess dependencies and c
 <br/>
 <img src="https://img.shields.io/badge/REST_API-64748B?style=flat-square" alt="REST APIs" />
 <img src="https://img.shields.io/badge/JSON-111827?style=flat-square" alt="JSON" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
@@ -331,7 +329,6 @@ I use technical understanding to clarify requirements, assess dependencies and c
 
 Building deeper capability in the areas that connect product decisions with customer and business outcomes.
 
-- **Product analytics:** funnels, adoption, retention, conversion and experimentation
 - **AI product management:** LLM foundations, prompt design, evaluation and responsible AI use cases
 - **Technical product ownership:** APIs, integrations, architecture fundamentals and data flows
 - **Product strategy:** discovery, prioritisation, MVP thinking and outcome-based roadmaps
