@@ -20,7 +20,7 @@ Technical Implementation and Product Delivery professional with 4+ years of expe
 ## Core competencies
 - **Implementation management:** Implementation planning, deployment coordination, go-live readiness, stakeholder communication, issue tracking, production support.
 - **Project and product delivery:** Milestone tracking, scope and dependency management, backlog prioritisation, requirements, user stories, acceptance criteria, sprint and release planning, Agile/Scrum.
-- **Systems and integrations:** REST APIs, JSON, API requirements, data mapping, Postman, Swagger/OpenAPI, SQL, PostgreSQL, enterprise application integration.
+- **Systems and integrations:** REST APIs, JSON, API requirements, data mapping, Swagger/OpenAPI, SQL, PostgreSQL, enterprise application integration.
 - **Quality and enablement:** UAT coordination, functional/integration/regression testing, defect triage, root-cause analysis, user training, change management, demonstrations, SOPs and knowledge transfer.
 
 ## Professional experience
@@ -39,7 +39,7 @@ Technical Implementation and Product Delivery professional with 4+ years of expe
 *July 2023 – October 2025 · Ernakulam, India*
 - Led requirements and integration coordination across **10+ travel supplier/distribution integrations**, including Amadeus, Sabre, Travelport, NDC and low-cost-carrier platforms.
 - Coordinated product delivery across **5+ concurrent B2B and B2C workstreams** covering flights, hotels, transfers, activities and holiday packages.
-- Defined REST API integration requirements, reviewed JSON request/response structures and data mappings using Postman and Swagger/OpenAPI, and coordinated implementation with engineering.
+- Defined REST API integration requirements, reviewed JSON request/response structures and data mappings using API documentation and Swagger/OpenAPI, and coordinated implementation with engineering.
 - Led UAT, defect triage and release readiness across **20+ product releases**; contributed to reported improvements in delivery efficiency and post-release quality.
 
 ### Trainee Software Engineer / IT Business Analyst — QDES Infotech Pvt. Ltd.
@@ -49,7 +49,7 @@ Technical Implementation and Product Delivery professional with 4+ years of expe
 - Supported integration of **5 clinical laboratory analysers**, result mapping, UAT and production issue resolution across **15+ releases**.
 
 ## Technical skills
-- **Tools:** Jira, Confluence, Figma, Lucidchart, Excel, Power BI, Postman, Swagger/OpenAPI.
+- **Tools:** Jira, Confluence, Figma, Lucidchart, Excel, Power BI, Swagger/OpenAPI.
 - **API/data:** REST APIs, JSON, SQL, PostgreSQL, data mapping, API documentation.
 - **Development exposure:** Angular, TypeScript, NestJS, Python, React.js.
 - **Domains:** Vulnerability management, SIEM workflows, HIMS/HIS, EHR/EMR, LIS, HL7, FHIR, GDS, Amadeus, Sabre, Travelport, NDC.
