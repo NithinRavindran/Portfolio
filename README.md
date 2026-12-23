@@ -21,6 +21,26 @@
 
 ---
 
+## Recruiter quick start
+
+**Target positioning:** Technical Product Manager · B2B SaaS · API Integrations · Product Strategy & Delivery
+
+**4+ years** across product/business analysis and technical delivery, with domain exposure in travel technology, healthcare systems and vulnerability/incident management.
+
+### Three strongest portfolio starting points
+
+| Start here | Evidence to review |
+|---|---|
+| [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) | Product requirements, lifecycle decisions, policy workflows and supplier integration scenarios |
+| [Technical Product Management Lab](https://github.com/NithinRavindran/Technical-Product-Management-Lab) | OpenAPI contract, Postman examples, test strategy and integration reliability |
+| [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Product discovery, prioritisation, delivery practices and cross-domain case studies |
+
+**Resume:** A downloadable resume link will be added after the final resume is selected. No placeholder download is provided.
+
+**Metric context:** [Read metric definitions and evidence checklist](PORTFOLIO-METRIC-EVIDENCE.md). Outcomes are reported project/team-level context, not individual-only attribution.
+
+---
+
 ## 01 — Profile
 
 I’m a product-focused professional with **4+ years of experience** across **Healthcare Systems, B2B & B2C Travel Technology, Corporate Travel Management, and Vulnerability & Incident Management**.
