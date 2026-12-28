@@ -40,6 +40,18 @@
 
 ---
 
+
+
+## Technical Project Management & Project Delivery
+
+Alongside my dedicated Product Management portfolio, I maintain a separate portfolio focused on **Technical Project Management, PMO Governance, Project Delivery and Product Ownership**.
+
+Explore:
+- [Technical Project Management & Project Delivery portfolio](https://github.com/NithinRavindran/Technical-Product-Management-Lab) — project governance, workstream planning, RAID, delivery execution, product ownership, technical integrations, UAT and release management.
+- [Product Management portfolio](https://github.com/NithinRavindran/Product_Management_Ownership) — product strategy, discovery, requirements, prioritisation and product case studies.
+
+The two repositories serve different purposes: product direction and discovery in the Product Management portfolio; execution governance and technical delivery in the project delivery portfolio.
+
 ## 01 — Profile
 
 I’m a product-focused professional with **4+ years of experience** across **Healthcare Systems, B2B & B2C Travel Technology, Corporate Travel Management, and Vulnerability & Incident Management**.
