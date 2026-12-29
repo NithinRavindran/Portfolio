@@ -5,12 +5,12 @@
 <p>
   <img src="https://img.shields.io/badge/EXPERIENCE-4%2B_years-167D78?style=for-the-badge" alt="4+ years of experience" />
   <img src="https://img.shields.io/badge/PRODUCT_DOMAINS-4-315A8B?style=for-the-badge" alt="Four product domains" />
-  <img src="https://img.shields.io/badge/FOCUS-Product_Management-5B5BD6?style=for-the-badge" alt="Product Management" />
+  <img src="https://img.shields.io/badge/FOCUS-Project_Delivery-5B5BD6?style=for-the-badge" alt="Product Management" />
 </p>
 
-### Product thinking. Technical understanding. Measurable delivery.
+### Technical delivery. Product ownership. Measurable outcomes.
 
-**Product Owner · Product Business Analyst · Technical Business Analyst**
+**Technical Project Management · Project Delivery · Product Ownership**
 
 [Explore projects](https://github.com/NithinRavindran?tab=repositories) &nbsp;·&nbsp;
 [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) &nbsp;·&nbsp;
@@ -23,7 +23,7 @@
 
 ## Recruiter quick start
 
-**Target positioning:** Technical Product Manager · B2B SaaS · API Integrations · Product Strategy & Delivery
+**Target positioning:** Technical Project Management · Project Delivery · PMO Governance · Product Ownership
 
 **4+ years** across product/business analysis and technical delivery, with domain exposure in travel technology, healthcare systems and vulnerability/incident management.
 
@@ -32,7 +32,7 @@
 | Start here | Evidence to review |
 |---|---|
 | [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) | Product requirements, lifecycle decisions, policy workflows and supplier integration scenarios |
-| [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Product discovery, prioritisation, delivery practices and cross-domain case studies |
+| [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Product discovery, prioritisation, delivery practices and cross-domain case studies |\n| [Technical Project Management & Project Delivery](https://github.com/NithinRavindran/Technical-Product-Management-Lab) | Governance, workstreams, RAID, delivery execution, integrations, UAT and release management |
 
 **Resume:** A downloadable resume link will be added after the final resume is selected. No placeholder download is provided.
 
@@ -347,7 +347,7 @@ Building deeper capability in the areas that connect product decisions with cust
 
 ## 09 — Let's connect
 
-I’m interested in **Product Owner, Product Analyst and Associate Product Manager** opportunities where I can bring together cross-domain product experience, business analysis and technical understanding.
+I’m interested in **Technical Project Management, Project Delivery, PMO and Product Ownership** opportunities where I can bring together cross-domain product experience, business analysis and technical understanding.
 
 <div align="center">
 
